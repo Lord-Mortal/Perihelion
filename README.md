@@ -2,7 +2,7 @@
 
 ### 🚀 Design. Analyse. Launch. Explore..
 
-**PERIHELION** is a spacecraft design and space exploration simulation built with Python and Pygame. Design spacecraft, balance engineering constraints, select scientific instruments, and attempt missions across the Solar System.
+**PERIHELION** is a spacecraft design and space exploration simulation built with Python and Pygame. Design spacecraft, balance engineering constraints, select scientific instruments, and attempt missions across the Solar System. ( VIBE CODED ENTIRELY USING CLAUDE )
 
 Every component matters. Mass, propulsion, power, communications, reliability, and budget all influence whether your mission succeeds.
 
